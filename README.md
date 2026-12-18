@@ -9,14 +9,14 @@ VPN configs **verified live from inside Iran** 🇮🇷 whose **real exit is in 
 
 Add the base64 URL to any client (v2rayNG, NekoBox, Hiddify, Streisand, …). Each config is named `<flag> CoreForge 6 NNN`, where the flag is the exit country and `NNN` is the speed rank (001 = fastest).
 
-## Latest run (2026-12-17)
+## Latest run (2026-12-18)
 
 | Stage | Count |
 |---|---|
-| Configs verified working from Iran this cycle | 4,043 |
-| **Exit in the US or Canada → published here** | **2,086** |
+| Configs verified working from Iran this cycle | 4,663 |
+| **Exit in the US or Canada → published here** | **2,277** |
 
-Exit countries: 🇺🇸 US ×1,577, 🇨🇦 CA ×509. The exit is **measured through the tunnel**, not guessed from the server address.
+Exit countries: 🇺🇸 US ×1,731, 🇨🇦 CA ×546. The exit is **measured through the tunnel**, not guessed from the server address.
 
 ## Method
 

@@ -13,10 +13,10 @@ Add the base64 URL to any client (v2rayNG, NekoBox, Hiddify, Streisand, …). Ea
 
 | Stage | Count |
 |---|---|
-| Configs verified working from Iran this cycle | 4,614 |
-| **Exit in the US or Canada → published here** | **2,279** |
+| Configs verified working from Iran this cycle | 4,529 |
+| **Exit in the US or Canada → published here** | **2,247** |
 
-Exit countries: 🇺🇸 US ×1,739, 🇨🇦 CA ×540. The exit is **measured through the tunnel**, not guessed from the server address.
+Exit countries: 🇺🇸 US ×1,716, 🇨🇦 CA ×531. The exit is **measured through the tunnel**, not guessed from the server address.
 
 ## Method
 
